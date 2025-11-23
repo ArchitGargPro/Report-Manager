@@ -1,0 +1,10 @@
+.share-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.share-button span:first-child {
+  font-size: 1rem;
+}
+

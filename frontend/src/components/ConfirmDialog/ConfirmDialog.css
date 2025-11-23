@@ -1,0 +1,10 @@
+.confirm-dialog-content {
+  padding: var(--spacing-md) 0;
+}
+
+.confirm-dialog-content p {
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+

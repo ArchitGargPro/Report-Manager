@@ -1,0 +1,151 @@
+.add-entry-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.json-editor {
+  font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 200px;
+}
+
+.error-message {
+  color: var(--color-error);
+  font-size: 0.8125rem;
+  margin-top: var(--spacing-xs);
+}
+
+.form-hint {
+  padding: var(--spacing-md);
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--color-primary);
+  margin-top: var(--spacing-md);
+}
+
+.form-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.form-toggle-separator {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* DatePicker styling */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  background: white;
+  color: var(--color-text);
+}
+
+.react-datepicker__input-container input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* DatePicker time select styling */
+.react-datepicker__time-container {
+  border-left: 1px solid var(--color-border);
+}
+
+.react-datepicker__time-container .react-datepicker__time {
+  background: white;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box {
+  width: 100%;
+}
+
+.react-datepicker__time-list-item {
+  color: var(--color-text);
+}
+
+.react-datepicker__time-list-item:hover {
+  background: var(--color-bg-hover);
+}
+
+.react-datepicker__time-list-item--selected {
+  background: var(--color-primary);
+  color: white;
+}
+
+/* Time-only picker styling */
+.react-datepicker--time-only {
+  width: auto;
+}
+
+.react-datepicker--time-only .react-datepicker__time-container {
+  border-left: none;
+  width: 100%;
+}
+
+/* Array input styling */
+.array-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.array-item-row {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: flex-start;
+}
+
+.array-item-row .input,
+.array-item-row .react-datepicker-wrapper {
+  flex: 1;
+}
+
+.array-item-row .btn-icon {
+  flex-shrink: 0;
+  padding: var(--spacing-xs);
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  background: white;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.array-item-row .btn-icon:hover {
+  color: var(--color-error);
+  border-color: var(--color-error);
+  background: var(--color-bg-hover);
+}
+
