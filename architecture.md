@@ -307,11 +307,15 @@ See `frontend/src/utils/urlState.ts`:
 - All date/time values stored as ISO 8601 strings in database
 - Frontend displays using column `format` (default: `dd/MM/yyyy HH:mm` for datetime, `dd/MM/yyyy` for date, `HH:mm` for time)
 - Date pickers: date-only for `date`, time-only for `time`, both for `datetime`
+- Separate column types: `date`, `time`, `datetime` for type-specific input handling
+- Filter operators: "before" and "after" mapped to `lt` and `gt` for backend compatibility
 
 **Multiple Values**:
 - When `single_value` is `false`, form shows multiple inputs with add/remove buttons
 - Table displays arrays as comma-separated formatted values
 - Supports all types: boolean checkboxes, date pickers, number inputs, text inputs
+- Form inputs: Multiple fields with add/remove buttons per array item
+- Display: Each array item formatted according to column type and format
 
 **Tradeoff**: Batch update (not real-time). Alternative: WebSocket for live updates (overkill for admin use case).
 
@@ -466,31 +470,6 @@ Key innovations:
 5. **Multiple values support** with array inputs and display
 6. **Type-specific date/time handling** with separate date, time, and datetime types
 7. **ISO format consistency** for date/time storage and comparison
-
-## Recent Updates
-
-### Date/Time Improvements
-- Separate `date`, `time`, and `datetime` column types
-- ISO 8601 format for all date/time storage
-- Column format configuration for display (e.g., `dd/MM/yyyy HH:mm`)
-- Date/time filters with "before" and "after" operators
-- Type-specific pickers: date-only, time-only, or both
-
-### Multiple Values Support
-- Arrays supported when `single_value` is `false`
-- Form inputs: multiple fields with add/remove buttons
-- Table display: comma-separated formatted values
-- Supports all types: boolean, date, time, datetime, string, number
-
-### UI/UX Enhancements
-- Clickable report cards (whole item navigates)
-- Grid/list view toggle
-- Entry count display instead of column count
-- Three-dot menu for row actions
-- Pinned rows stay on top after sorting
-- Breadcrumb navigation
-- About page with markdown content
-- Improved filter UI with type-specific inputs
 
 For questions or contributions, see the main [README.md](./README.md).
 
